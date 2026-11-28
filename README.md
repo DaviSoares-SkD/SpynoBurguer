@@ -1,3 +1,4 @@
 # SpynoBurguer
 
-Projeto criado automaticamente 🚀
+Projeto criado automaticamente.
+
