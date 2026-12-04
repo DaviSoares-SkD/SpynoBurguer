@@ -1,4 +1,3 @@
 # SpynoBurguer
 
 Projeto criado automaticamente.
-
